@@ -583,7 +583,7 @@ export default function SubstackAlternativesPage() {
             </Link>
           </div>
         </section>
-      
+
         {/* SEO-PRICING-ALTERNATIVES-CLUSTER-20260928 */}
         <section className="mt-14 border-t border-gray-200 pt-10">
           <h2 className="text-2xl font-bold">
@@ -608,6 +608,43 @@ export default function SubstackAlternativesPage() {
         </section>
 
 </article>
-    </main>
+
+      {/* NEWSLETTERFIT-MIGRATION-20261130 */}
+      <section id="substack-migration-guide" className="mx-auto max-w-4xl px-6 py-12">
+        <h2 className="text-3xl font-bold">
+          How to migrate from Substack to another newsletter platform
+        </h2>
+        <p className="mt-4 leading-7 text-gray-700">
+          Moving away from Substack involves more than comparing fees.
+          Before switching, protect your subscribers, posts, paid memberships
+          and existing links.
+        </p>
+        <ol className="mt-6 list-decimal space-y-4 pl-6 leading-7 text-gray-700">
+          <li><strong>Back up your content and subscriber list.</strong> Export
+          your subscriber CSV and publication content from Substack.</li>
+          <li><strong>Choose the destination.</strong> Confirm the new
+          platform supports your free and paid subscribers, email features,
+          content format and budget.</li>
+          <li><strong>Import and test.</strong> Check subscriber counts,
+          consent records, imported posts and email delivery before
+          announcing the move.</li>
+          <li><strong>Plan paid subscriber migration separately.</strong>
+          Exporting email addresses does not automatically transfer recurring
+          payments. Confirm the destination's Stripe migration options and
+          limitations, including app-store subscriptions.</li>
+          <li><strong>Prevent duplicate charges.</strong> Coordinate billing
+          transitions, verify renewal dates and paid access, then communicate
+          the change to subscribers. Check domain settings and old links.</li>
+        </ol>
+        <p className="mt-6 leading-7 text-gray-700">
+          Before switching, use our{" "}
+          <a href="/substack-fee-calculator" className="font-semibold underline">
+            free Substack fee calculator
+          </a>{" "}
+          to estimate the costs you currently pay.
+        </p>
+      </section>
+
+</main>
   );
 }

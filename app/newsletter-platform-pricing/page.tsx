@@ -78,7 +78,7 @@ export default function NewsletterPlatformPricingPage() {
             <li><strong>Substack:</strong> 10% of paid subscription revenue, plus Stripe processing and recurring billing fees.</li>
             <li><strong>Beehiiv:</strong> 0% platform take rate on paid subscriptions; Lite starts at $49/month billed annually at 1,000 subscribers, plus processing.</li>
             <li><strong>Ghost:</strong> 0% platform transaction fees; Publisher starts at $29/month billed annually at 1,000 members, plus processing.</li>
-            <li><strong>Kit:</strong> 0.6% platform fee on paid newsletters plus card processing (typically 2.9% + $0.30 per transaction for US cards).</li>
+            <li><strong>Kit:</strong> Kit Commerce charges 3.5% + $0.30 per USD transaction in total, including card processing. Kit&apos;s 0.6% platform fee is already included in that total, not charged on top.</li>
           </ul>
 
           <p className="mt-4 leading-7 text-gray-700">

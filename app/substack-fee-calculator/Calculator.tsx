@@ -4,8 +4,10 @@ import { useState } from "react";
 
 export default function Calculator() {
   const [paidSubscribers, setPaidSubscribers] = useState(100);
-  const [price, setPrice] = useState(8);
+  const [monthlyPrice, setMonthlyPrice] = useState(8);
+  const [annualPrice, setAnnualPrice] = useState(80);
   const [billing, setBilling] = useState("monthly");
+  const price = billing === "monthly" ? monthlyPrice : annualPrice;
 
   const chargesPerYear = billing === "monthly" ? 12 : 1;
 
@@ -17,7 +19,7 @@ export default function Calculator() {
   const stripeBillingFee = annualRevenue * 0.007;
 
   const stripeFixedFee =
-    paidSubscribers * 0.3 * chargesPerYear;
+    (price > 0 ? paidSubscribers * 0.3 * chargesPerYear : 0);
 
   const totalFees =
     substackFee +
@@ -59,7 +61,7 @@ export default function Calculator() {
 
         <label>
           <span className="mb-2 block font-medium">
-            Subscription price (USD)
+            {billing === "monthly" ? "Monthly" : "Annual"} subscription price (USD)
           </span>
 
           <input
@@ -67,9 +69,14 @@ export default function Calculator() {
             min="0"
             step="0.01"
             value={price}
-            onChange={(e) =>
-              setPrice(Number(e.target.value))
-            }
+            onChange={(e) => {
+                const value = Math.max(0, Number(e.target.value) || 0);
+                if (billing === "monthly") {
+                  setMonthlyPrice(value);
+                } else {
+                  setAnnualPrice(value);
+                }
+              }}
             className="w-full rounded-xl border border-gray-300 p-4"
           />
         </label>
@@ -87,7 +94,14 @@ export default function Calculator() {
             <option value="monthly">Monthly</option>
             <option value="annual">Annual</option>
           </select>
-        </label>
+            {/* NEWSLETTERFIT-BILLING-20261130 */}
+            <p className="mt-2 text-xs leading-5 text-gray-500">
+              {billing === "monthly"
+                ? "Enter the monthly subscription price. The estimate assumes 12 charges per year."
+                : "Enter the full annual subscription price. The estimate assumes one charge per year."}
+              {" "}For USD accounts, Substack lists minimum prices of $5/month or $30/year.
+            </p>
+          </label>
       </div>
 
       <div className="mt-8 rounded-3xl bg-gray-950 p-8 text-white">

@@ -30,7 +30,7 @@ export default function SubstackFeeCalculator() {
 
       <section className="mx-auto max-w-5xl px-6 py-16 text-center">
         <p className="text-sm font-bold uppercase tracking-wide text-gray-500">
-          Free Calculator · Updated October 2026
+          Free Calculator · Updated November 2026
         </p>
 
         <h1 className="mx-auto mt-4 max-w-4xl text-5xl font-bold tracking-tight md:text-6xl">
@@ -39,7 +39,7 @@ export default function SubstackFeeCalculator() {
 
         <p className="mx-auto mt-6 max-w-2xl text-xl leading-8 text-gray-600">
           How much does Substack take? Calculate Substack's 10% platform fee,
-          estimated Stripe fees and exactly how much revenue you keep from paid
+          estimated Stripe fees and how much revenue you could keep from paid
           subscriptions.
         </p>
       </section>
@@ -93,6 +93,7 @@ export default function SubstackFeeCalculator() {
         </div>
       </section>
 
+      <div className="mx-auto max-w-4xl px-6 pb-20">
         {/* SEO-SUBSTACK-FEE-EXPANSION-20260914 */}
         <section className="mt-12 rounded-3xl bg-gray-50 p-8">
           <h2 className="text-3xl font-bold">
@@ -106,10 +107,11 @@ export default function SubstackFeeCalculator() {
           </p>
 
           <p className="mt-4 leading-7 text-gray-700">
-            NewsletterFit uses your number of paid subscribers and subscription
-            price to estimate monthly subscription revenue and fees. Actual
-            payment-processing costs can vary by country, currency and payment
-            method.
+            NewsletterFit uses your number of paid subscribers, subscription
+            price and billing frequency to estimate annual revenue and fees.
+            Monthly billing assumes 12 payments per subscriber per year;
+            annual billing assumes one. Actual costs can vary by country,
+            currency, payment method, taxes, refunds and other factors.
           </p>
 
           <p className="mt-5 text-sm leading-6 text-gray-500">
@@ -257,6 +259,17 @@ export default function SubstackFeeCalculator() {
             to see where the economics begin to change.
           </p>
 
+          <p className="mt-4 leading-7 text-gray-700">
+            Considering a move away from Substack? Explore our{" "}
+            <Link
+              href="/substack-alternatives"
+              className="font-semibold text-[#2860B8] underline underline-offset-4"
+            >
+              Substack alternatives guide
+            </Link>{" "}
+            before choosing a new platform.
+          </p>
+
           <h2 className="mt-12 text-3xl font-bold">
             Substack fees FAQ
           </h2>
@@ -304,12 +317,14 @@ export default function SubstackFeeCalculator() {
           </div>
 
           <p className="mt-8 text-sm text-gray-500">
-            Fee information reviewed in October 2026. Platform and
+            Fee information reviewed in November 2026. Platform and
             payment-processing fees can change.
           </p>
         </section>
 
 
-</main>
+      </div>
+
+    </main>
   );
 }
