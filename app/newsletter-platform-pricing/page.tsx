@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Newsletter Platform Pricing Compared (2026): Fees & Costs | NewsletterFit",
+  title: "Newsletter Platform Pricing (2026): Compare 6 Platforms",
   description:
-    "Newsletter platform pricing in 2026: compare free-plan limits, monthly fees and paid subscription costs for Beehiiv, Substack, Kit, Ghost and more.",
+    "Compare newsletter pricing, free plans and paid subscription fees across Substack, Beehiiv, Kit, Ghost, MailerLite and GetResponse. Free cost calculator.",
   alternates: {
     canonical: "/newsletter-platform-pricing",
   },
