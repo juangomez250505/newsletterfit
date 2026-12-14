@@ -62,6 +62,26 @@ export default function NewsletterPlatformPricingPage() {
           newsletter revenue.
         </p>
 
+        {/* NEWSLETTERFIT-PRIMARY-CTA-20261214 */}
+        <div className="mt-8 rounded-2xl border border-blue-200 bg-blue-50 p-6">
+          <h2 className="text-xl font-bold">
+            Compare costs using your own numbers
+          </h2>
+          <p className="mt-2 leading-7 text-gray-700">
+            Estimate platform costs based on your audience size,
+            paid subscribers and subscription price.
+          </p>
+          <Link
+            href="/#calculator"
+            className="mt-4 inline-block rounded-xl bg-[#2860B8] px-6 py-3 font-semibold text-white"
+          >
+            Compare my newsletter costs →
+          </Link>
+          <p className="mt-3 text-sm text-gray-600">
+            Free to use. No signup required.
+          </p>
+        </div>
+
         {/* SEO-PREMIUM-FEES-20261026 */}
         <section className="mt-12 rounded-2xl border border-blue-200 bg-blue-50/40 p-6 sm:p-8">
           <h2 className="text-2xl font-bold sm:text-3xl">
@@ -195,7 +215,7 @@ export default function NewsletterPlatformPricingPage() {
                     Starter from $15.58/month billed yearly
                   </td>
                   <td className="px-5 py-4">
-                    14-day free trial
+                    Up to 500 contacts; 14 days of premium features
                   </td>
                   <td className="px-5 py-4">
                     Premium newsletters available on Creator
@@ -271,6 +291,80 @@ export default function NewsletterPlatformPricingPage() {
               </p>
             </div>
           </div>
+        </section>
+
+        {/* NEWSLETTERFIT-COST-SCENARIOS-20261214 */}
+        <section className="mt-16">
+          <h2 className="text-3xl font-bold">
+            Newsletter costs at $100, $500 and $1,000 in monthly revenue
+          </h2>
+
+          <p className="mt-4 leading-7 text-gray-700">
+            These examples assume 1,000 total subscribers and a
+            $5 monthly paid subscription. Compare the platform cost
+            as more readers become paying members.
+          </p>
+
+          <div className="mt-6 grid gap-4 md:grid-cols-3">
+            {[
+              { paid: 20, revenue: 100 },
+              { paid: 100, revenue: 500 },
+              { paid: 200, revenue: 1000 },
+            ].map((scenario) => (
+              <div
+                key={scenario.paid}
+                className="rounded-2xl border border-gray-200 p-5"
+              >
+                <h3 className="text-xl font-bold">
+                  {scenario.paid} paid subscribers
+                </h3>
+                <p className="mt-2 text-sm text-gray-600">
+                  Monthly revenue
+                </p>
+                <p className="text-3xl font-bold text-[#2860B8]">
+                  ${scenario.revenue.toLocaleString("en-US")}
+                </p>
+
+                <dl className="mt-5 space-y-3 text-sm">
+                  <div className="flex justify-between gap-2">
+                    <dt>Substack</dt>
+                    <dd className="font-semibold">
+                      ${scenario.revenue * 0.1}
+                    </dd>
+                  </div>
+                  <div className="flex justify-between gap-2">
+                    <dt>Beehiiv Lite</dt>
+                    <dd className="font-semibold">$49</dd>
+                  </div>
+                  <div className="flex justify-between gap-2">
+                    <dt>Ghost Publisher</dt>
+                    <dd className="font-semibold">$29</dd>
+                  </div>
+                </dl>
+              </div>
+            ))}
+          </div>
+
+          <p className="mt-4 text-sm leading-6 text-gray-600">
+            USD platform-cost estimates only. Payment processing,
+            recurring billing fees, taxes and migration costs are
+            excluded. Beehiiv and Ghost prices are monthly equivalents
+            with annual billing, not month-to-month quotes.
+            Higher audience tiers may cost more.
+          </p>
+
+          <p className="mt-4 leading-7 text-gray-700">
+            Revenue is not the only consideration. Compare platform
+            features, audience growth and migration requirements
+            before switching providers.
+          </p>
+
+          <Link
+            href="/#calculator"
+            className="mt-5 inline-block rounded-xl bg-[#2860B8] px-6 py-3 font-semibold text-white"
+          >
+            Calculate costs for your newsletter →
+          </Link>
         </section>
 
         <section className="mt-16">
@@ -446,7 +540,22 @@ export default function NewsletterPlatformPricingPage() {
             grows.
           </p>
 
+          <p className="mt-3 text-sm leading-6 text-gray-600">
+            Revenue scenarios and GetResponse free-plan details
+            reviewed December 14, 2026.
+          </p>
+
           <div className="mt-5 space-y-3 text-sm">
+            <p>
+              <a href="https://www.getresponse.com/pricing/free" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#2860B8] underline">
+                GetResponse free account limits
+              </a>
+            </p>
+            <p>
+              <a href="https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#2860B8] underline">
+                Substack platform fees
+              </a>
+            </p>
             <p>
               <a href="https://www.beehiiv.com/pricing" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#2860B8] underline">
                 Beehiiv pricing
